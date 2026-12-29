@@ -1,0 +1,4 @@
+BMP_MUTE BITMAP ".\res\mute.bmp"
+BMP_MUTE_VERTICAL BITMAP ".\res\mute_vertical.bmp"
+
+

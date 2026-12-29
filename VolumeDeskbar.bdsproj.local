@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2006/12/16 22:42:08.562.pas,C:\Home\Task\Current\VolumeDeskbar\Unit1.pas=C:\Home\Task\Current\VolumeDeskbar\Hook.pas</Transaction>
+    <Transaction>2007/01/13 14:02:09.218.pas,C:\Home\Task\Current\VolumeDeskbar\Unit1.pas=C:\Home\Task\Current\VolumeDeskbar\Hotkey.pas</Transaction>
+    <Transaction>2007/09/15 22:16:34.623.pas,C:\Users\ishio\Documents\sdoc\devel\VolumeDeskbar\Unit1.pas=C:\Users\ishio\Documents\sdoc\devel\VolumeDeskbar\SoundVolume.pas</Transaction>
+    <Transaction>2007/09/24 15:57:34.883.pas,C:\Users\ishio\Documents\sdoc\devel\VolumeDeskbar\Unit1.pas=C:\Users\ishio\Documents\sdoc\devel\VolumeDeskbar\OSVersion.pas</Transaction>
+  </Transactions>
+</BorlandProject>
